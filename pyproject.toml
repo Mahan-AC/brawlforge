@@ -1,0 +1,12 @@
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra"
+
+[tool.ruff]
+target-version = "py313"
+line-length = 100
+include = ["config.py", "run_game.py", "src/**/*.py", "tests/**/*.py"]
+extend-exclude = ["whole_game.py", "src/assets/**"]
+
+[tool.ruff.lint]
+select = ["E4", "E9", "F63", "F7", "F82"]
