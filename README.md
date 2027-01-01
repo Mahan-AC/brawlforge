@@ -95,7 +95,3 @@ src/
     taunts.py        built-in taunts
 tests/               headless tests
 ```
-
-## License
-
-MIT, see [LICENSE](LICENSE).
