@@ -139,3 +139,7 @@ whole_game.py
 
 # Pyre type checker
 .pyre/
+
+# Tool caches
+.ruff_cache/
+Thumbs.db
